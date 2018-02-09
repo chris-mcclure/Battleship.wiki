@@ -1,1 +1,2 @@
 [Imgur](https://i.imgur.com/bs5Kvol.png)
+<blockquote class="imgur-embed-pub" lang="en" data-id="bs5Kvol"><a href="//imgur.com/bs5Kvol"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
