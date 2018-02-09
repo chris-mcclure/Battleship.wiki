@@ -1,0 +1,1 @@
+Settled on implementing a battleship game with a gui.
