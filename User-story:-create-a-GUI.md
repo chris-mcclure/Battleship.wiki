@@ -1,5 +1,5 @@
 **As a:** person living in 2018
 
-**I want a:** GUI
+**I want to:** use a GUI
 
 **So I can:** play the game
