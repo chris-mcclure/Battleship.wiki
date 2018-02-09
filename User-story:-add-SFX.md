@@ -10,6 +10,6 @@
 
 ***
 
-**Workload** Moderate
+**Workload:** Moderate
 
-**Priority:** low
+**Priority:** Low
