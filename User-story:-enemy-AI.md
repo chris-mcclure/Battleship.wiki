@@ -10,6 +10,6 @@
 
 ***
 
-**Worload:** High
+**Workload:** High
 
 **Priority:** High, because I dont know how you could play this game with two people on the same screen
