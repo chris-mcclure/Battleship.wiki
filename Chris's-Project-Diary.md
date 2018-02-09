@@ -1,1 +1,8 @@
-Settled on implementing a battleship game with a gui.
+**Battleship**
+****
+
+* Added a few user stories.
+* Downloaded SFML
+
+****
+**Time Spent today:** 1 hour
