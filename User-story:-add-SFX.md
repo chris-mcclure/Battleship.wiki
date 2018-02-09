@@ -4,4 +4,6 @@
 
 **So I can:** become immersed in the battleship experience
 
+***
+
 **Notes:**
