@@ -7,3 +7,6 @@
 ***
 
 **Notes:**
+
+**Difficulty: ** moderate? idk
+**Priority: ** low
