@@ -6,10 +6,10 @@
 
 ***
 
-**Notes:**
+**Notes:** How would you even play battleship with two people on the same screen?
 
 ***
 
 **Workload:** High
 
-**Priority:** High, because I dont know how you could play this game with two people on the same screen
+**Priority:** High
