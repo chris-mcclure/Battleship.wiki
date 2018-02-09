@@ -10,6 +10,6 @@
 
 ***
 
-**Difficulty:** moderate? idk
+**Workload** Moderate
 
 **Priority:** low
