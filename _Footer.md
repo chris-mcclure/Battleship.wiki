@@ -1,1 +1,1 @@
-![alt text](https://imgur.com/bs5Kvol)
+[Imgur](https://i.imgur.com/bs5Kvol.png)
