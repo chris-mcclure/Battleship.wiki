@@ -6,3 +6,15 @@ Did some research on SFML for implementing the GUI
 
 Time spent today: 2 hours
 ***
+**Feb 17, 2018**
+
+Was able to get SFML working on my machine but it looks like it doesnt play nice with chris's OSX version, so I decided to just work on the header files and everything else
+
+
+Chris and I planned out visually how we wanted to code to be constructed and did a little pair programming
+
+
+Created classes for the GameState, Player, and Ships
+
+Time spent today: 8 hours
+***
