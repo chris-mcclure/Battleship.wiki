@@ -16,10 +16,16 @@
 * Updated GUI to include menu bar and air plane.
 
 
+
 **Time Spent today:** 2 hour
 ****
 **2/17/19**
 * Changed origin on airplane
 
 **Time Spent today:** 1 hour
+****
+**2/18/18**
+* Created Main menu screen
+
+**Time Spent today:** 3 hour
 
