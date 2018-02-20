@@ -18,3 +18,13 @@ Created classes for the GameState, Player, and Ships
 
 Time spent today: 8 hours
 ***
+**Feb 18, 2018**
+
+Learned how to actually used SFML, we decided to restructure our program using a method we learned about from
+
+the SFML github called cScreen. Spent the rest of the day learning how to do things and setting up the main menu 
+
+and game board.
+
+Time spent today:  10 hours
+***
