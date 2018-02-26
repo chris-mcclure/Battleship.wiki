@@ -36,4 +36,4 @@
 **2/25/18**
 *Pair programmed a partial working copy of the battleship game incorporating many of the already created animations.
 
-**Time Spent Today:**8.5 hours :(
+**Time Spent Today:** 8.5 hours :(
