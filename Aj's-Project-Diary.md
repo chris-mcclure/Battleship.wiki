@@ -28,3 +28,10 @@ and game board.
 
 Time spent today:  10 hours
 ***
+
+changed Ship classes to contain a sprite for each component, based on it's size. All logic using position matching was redone to use int coordinates rather than random float values.
+
+basically just finished the rest of the thing, started out really strong but my code got really sloppy around hour 10, but deadline was looming
+
+Time spent today: 12 hours
+***
